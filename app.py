@@ -13,6 +13,8 @@ import os
 import logging
 from werkzeug.utils import secure_filename
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.config.update(
     SECRET_KEY=os.environ.get('SECRET_KEY', 'nutrimart-dev-secret-change-in-production'),
